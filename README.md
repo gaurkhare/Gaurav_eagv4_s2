@@ -139,14 +139,14 @@ A **success** means the final reply is valid **and** the grouping passes that wi
 ### Results: two models on the baseline set
 
 <!-- RESULTS_TABLE_START -->
-| Model | Success | Valid JSON, 1st try | Valid after 1 retry | Median latency | p95 latency | Median first token | Tokens in / out | Cost (12 tasks) | Cost per task |
-|---|---|---|---|---|---|---|---|---|---|
-| `gemini-3.5-flash` | 11/12 (92%) | 11/12 (92%) | 11/12 (92%) | 34.44 s | 100.85 s | 34.07 s | 4,066 / 1,090 | $0.0159 | $0.00133 |
-| `gemini-3.1-flash-lite` | 11/12 (92%) | 12/12 (100%) | 12/12 (100%) | 1.45 s | 2.07 s | 1.04 s | 4,340 / 3,073 | $0.00569 | $0.00047 |
+| Model | Success | Valid JSON, 1st try | Valid after 1 retry | Median latency | p95 latency | Median first token | Tokens in / out | Cost (12 tasks) | Cost per task | API errors |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `gemini-3-flash-preview` | 11/12 (92%) | 12/12 (100%) | 12/12 (100%) | 4.13 s | 48.90 s | 3.87 s | 4,340 / 3,092 | $0.0114 | $0.00095 | 0 |
+| `gemini-3.1-flash-lite` | 10/12 (83%) | 12/12 (100%) | 12/12 (100%) | 1.44 s | 3.69 s | 1.12 s | 4,340 / 2,988 | $0.00557 | $0.00046 | 0 |
 
-*Measured on 2026-12-18 across all 12 baseline windows (`thinking=low`, paid-tier rates; free tier is $0). Full per-task breakdown in [`docs/RESULTS.md`](docs/RESULTS.md) and raw data in [`docs/results.json`](docs/results.json).*
+*Measured on 2026-12-18 across all 12 baseline windows (`thinking=low`, paid-tier rates; free tier is $0). Both models report thinking tokens (`1,994` on `gemini-3-flash-preview`, `1,457` on `gemini-3.1-flash-lite`), included in output tokens and cost. Full per-task breakdown in [`docs/RESULTS.md`](docs/RESULTS.md) and raw data in [`docs/results.json`](docs/results.json).*
 
-**Takeaway:** Both models passed 11/12 windows, but `gemini-3.1-flash-lite` was ~24× faster at median (`1.45 s` vs `34.44 s`), 2.8× cheaper (`$0.00569` vs `$0.0159`), and produced valid schema-compliant JSON on the first try on all 12/12 windows (its single task miss was splitting the `debugging-session` GitHub issue/PR/CI tabs across groups, while `gemini-3.5-flash` timed out on `duplicate-tabs`). For an interactive popup, `gemini-3.1-flash-lite` is the better default.
+**Takeaway:** `gemini-3-flash-preview` had higher grouping accuracy (11/12 vs 10/12), while `gemini-3.1-flash-lite` was 2.9× faster at median (`1.44 s` vs `4.13 s`), 13× faster at p95 (`3.69 s` vs `48.90 s`), and 2.1× cheaper (`$0.00557` vs `$0.0114`), with 100% first-try valid JSON and 0 API errors on both models. *(Note: an earlier test run on `gemini-3.5-flash` hit the 20 requests/day free-tier cap and showed ~34 s median wait-to-first-token with `0` reported thinking tokens — suggesting free-tier queueing or unreported thinking, which would undercount its paid-tier cost — so this clean head-to-head uses `gemini-3-flash-preview` vs `gemini-3.1-flash-lite`.)*
 <!-- RESULTS_TABLE_END -->
 
 ### Privacy
@@ -156,7 +156,7 @@ Only tab titles and URLs (path cut to 60 characters) are sent, and only when you
 ## Tests
 
 ```bash
-npm test        # 18 unit tests: sessions logic, plus validator, SSE parser, API fallback/429, retry loop, scoring
+npm test        # 19 unit tests: sessions logic, plus validator, SSE parser, API fallback/429/timeout, retry loop, scoring
 npm run e2e     # 10 end-to-end checks of save/restore in headless Chrome (needs playwright)
 npm run e2e:ai  # 11 end-to-end checks of Organize with AI and the benchmark page, against a local fake Gemini
 npm run bench   # times the pure logic for a 100-tab window

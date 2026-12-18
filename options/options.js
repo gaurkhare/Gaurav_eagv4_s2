@@ -38,8 +38,8 @@ function renderTables(result) {
   const s = result.summary;
   const pct = (a, b) => `${a}/${b} (${Math.round((100 * a) / b)}%)`;
   const sec = x => (x == null ? "n/a" : `${x.toFixed(2)} s`);
-  $("summaryTable").innerHTML = `<table><tr><th>Model</th><th>Success</th><th>Valid JSON, 1st try</th><th>Valid after 1 retry</th><th>Median latency</th><th>p95 latency</th><th>Median first token</th><th>Tokens in / out</th><th>Cost (${result.taskCount} tasks)</th></tr>${s.map(x =>
-    `<tr><td><code>${x.model}</code></td><td>${pct(x.success, x.tasks)}</td><td>${pct(x.validFirstTry, x.tasks)}</td><td>${pct(x.validAfterRetry, x.tasks)}</td><td>${sec(x.medianLatencyS)}</td><td>${sec(x.p95LatencyS)}</td><td>${sec(x.medianFirstTokenS)}</td><td>${x.tokensIn} / ${x.tokensOut}</td><td>${fmtUsd(x.totalCost)}</td></tr>`).join("")}</table>
+  $("summaryTable").innerHTML = `<table><tr><th>Model</th><th>Success</th><th>Valid JSON, 1st try</th><th>Valid after 1 retry</th><th>Median latency</th><th>p95 latency</th><th>Median first token</th><th>Tokens in / out</th><th>Cost (${result.taskCount} tasks)</th><th>API errors</th></tr>${s.map(x =>
+    `<tr><td><code>${x.model}</code></td><td>${pct(x.success, x.tasks)}</td><td>${pct(x.validFirstTry, x.tasks)}</td><td>${pct(x.validAfterRetry, x.tasks)}</td><td>${sec(x.medianLatencyS)}</td><td>${sec(x.p95LatencyS)}</td><td>${sec(x.medianFirstTokenS)}</td><td>${x.tokensIn} / ${x.tokensOut}</td><td>${fmtUsd(x.totalCost)}</td><td>${x.apiErrors ?? 0}</td></tr>`).join("")}</table>
     <p class="muted">Cost uses paid-tier prices; on the free tier the actual charge is $0. Output includes thinking tokens.</p>`;
   const tasks = [...new Set(result.rows.map(r => r.task))];
   $("taskTable").innerHTML = `<table><tr><th>Task</th>${result.models.map(m => `<th><code>${m}</code></th>`).join("")}</tr>${tasks.map(t => `<tr><td>${t}</td>${result.models.map(m => {

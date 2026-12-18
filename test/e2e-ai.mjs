@@ -57,7 +57,10 @@ function buildPassingGroupingForTask(promptText) {
   return null;
 }
 
+const CORS = { "access-control-allow-origin": "*", "access-control-allow-headers": "content-type, x-goog-api-key", "access-control-allow-methods": "POST, OPTIONS" };
 const geminiServer = http.createServer((req, res) => {
+  // Extension pages need CORS to reach a local server (the manifest only allows googleapis.com).
+  if (req.method === "OPTIONS") { res.writeHead(204, CORS); return res.end(); }
   let raw = "";
   req.on("data", c => { raw += c; });
   req.on("end", async () => {
@@ -103,7 +106,7 @@ const geminiServer = http.createServer((req, res) => {
       }
     }
 
-    res.writeHead(200, { "content-type": "text/event-stream", "cache-control": "no-cache" });
+    res.writeHead(200, { ...CORS, "content-type": "text/event-stream", "cache-control": "no-cache" });
     const text = JSON.stringify(replyObj);
     const step = slow ? 22 : text.length;
     for (let i = 0; i < text.length; i += step) {

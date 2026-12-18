@@ -241,3 +241,13 @@ test("checkTask, summarize, and markdown table formatters score baseline tasks a
   assert.match(pt, /✅ 1\.2 s/);
   assert.match(pt, /⚠️ 2\.5 s, retried/);
 });
+
+test("a hung request times out, is retried once, then reported as an API error", async () => {
+  _resetGeminiCache();
+  let calls = 0;
+  const hang = (url, init) => { calls++; return new Promise((_, rej) => init.signal.addEventListener("abort", () => rej(new Error("aborted")))); };
+  await assert.rejects(
+    streamGenerate({ apiKey: "k", model: "m", contents: [], fetchImpl: hang, timeoutMs: 30 }),
+    /Timed out after 0.03 s/);
+  assert.equal(calls, 2);
+});

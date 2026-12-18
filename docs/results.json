@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-18T14:37:21.960Z",
+  "date": "2026-12-18T16:40:06.577Z",
   "models": [
-    "gemini-3.5-flash",
+    "gemini-3-flash-preview",
     "gemini-3.1-flash-lite"
   ],
   "taskCount": 12,
   "rows": [
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "course-and-trip",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 40.67,
-      "firstTokenS": 40.39,
+      "latencyS": 14.81,
+      "firstTokenS": 14.68,
       "tokensIn": 374,
-      "tokensOut": 79,
+      "tokensOut": 87,
       "tokensThinking": 0,
-      "cost": 0.001272,
+      "cost": 0.000448,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "AI Course & Goa Trip Planning",
-        "summary": "Tabs organized for studying modern LLM internals and planning a trip to Goa including flights and hotels.",
+        "session_name": "EAG Course & Goa Trip Planning",
+        "summary": "This window contains resources for an LLM internals course and planning for a trip to North Goa including flights, hotels, and activities.",
         "groups": [
           {
-            "name": "LLM & Tokenizers",
+            "name": "LLM Internals Course",
             "color": "blue",
             "tabs": [
               0,
@@ -48,29 +49,38 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "single-topic",
-      "success": true,
+      "success": false,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 39.91,
-      "firstTokenS": 39.7,
+      "latencyS": 5,
+      "firstTokenS": 4.83,
       "tokensIn": 264,
-      "tokensOut": 55,
+      "tokensOut": 61,
       "tokensThinking": 0,
-      "cost": 0.000891,
-      "fails": [],
+      "cost": 0.000315,
+      "fails": [
+        "tabs 0,1,2,3 should share a group"
+      ],
       "firstErrors": [],
       "reply": {
-        "session_name": "React useEffect Learning & Troubleshooting",
-        "summary": "Tabs focused on learning React fundamentals, understanding the useEffect hook, and resolving duplicate execution in development.",
+        "session_name": "React Hooks Learning",
+        "summary": "Resources and troubleshooting for React development with a focus on understanding the useEffect hook.",
         "groups": [
           {
-            "name": "React useEffect",
+            "name": "React Fundamentals",
             "color": "blue",
             "tabs": [
-              0,
+              0
+            ]
+          },
+          {
+            "name": "useEffect Guide",
+            "color": "cyan",
+            "tabs": [
               1,
               2,
               3
@@ -80,26 +90,27 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "same-site-different-tasks",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 100.85,
-      "firstTokenS": 100.56,
+      "latencyS": 3.05,
+      "firstTokenS": 2.53,
       "tokensIn": 312,
-      "tokensOut": 60,
-      "tokensThinking": 0,
-      "cost": 0.001008,
+      "tokensOut": 120,
+      "tokensThinking": 367,
+      "cost": 0.001617,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Transformers & Butter Chicken",
-        "summary": "Learning about transformer architecture and looking up butter chicken recipes.",
+        "session_name": "Transformers Learning & Cooking Prep",
+        "summary": "This session involves studying transformer architecture and attention mechanisms while looking up butter chicken recipes.",
         "groups": [
           {
-            "name": "Transformer AI",
+            "name": "Transformer Models",
             "color": "blue",
             "tabs": [
               0,
@@ -108,7 +119,7 @@
             ]
           },
           {
-            "name": "Butter Chicken",
+            "name": "Butter Chicken Recipe",
             "color": "orange",
             "tabs": [
               2,
@@ -119,26 +130,27 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "job-hunt",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 25.28,
-      "firstTokenS": 24.93,
+      "latencyS": 3.14,
+      "firstTokenS": 2.84,
       "tokensIn": 366,
-      "tokensOut": 68,
-      "tokensThinking": 0,
-      "cost": 0.001161,
+      "tokensOut": 75,
+      "tokensThinking": 466,
+      "cost": 0.001806,
       "fails": [],
       "firstErrors": [],
       "reply": {
         "session_name": "Job Applications and Utility Bills",
-        "summary": "Managing AI/ML job applications alongside routine utility and bank bill payments.",
+        "summary": "This window contains resources for machine learning job hunting and tabs for managing monthly bill payments and banking.",
         "groups": [
           {
-            "name": "Job Search",
+            "name": "ML Job Search",
             "color": "blue",
             "tabs": [
               0,
@@ -148,7 +160,7 @@
             ]
           },
           {
-            "name": "Bill Payments",
+            "name": "Bills & Banking",
             "color": "orange",
             "tabs": [
               4,
@@ -160,112 +172,27 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "debugging-session",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 33.27,
-      "firstTokenS": 33.06,
+      "latencyS": 1.48,
+      "firstTokenS": 1.05,
       "tokensIn": 378,
-      "tokensOut": 75,
+      "tokensOut": 92,
       "tokensThinking": 0,
-      "cost": 0.001242,
+      "cost": 0.000465,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Debugging OrderTable Map Bug",
-        "summary": "Investigating and fixing a null array error in the OrderTable component with MDN docs and GitHub PRs.",
+        "session_name": "Debugging OrderTable Map Error",
+        "summary": "Troubleshooting a JavaScript TypeError in the OrderTable component by reviewing GitHub issues, pull requests, CI status, and MDN documentation.",
         "groups": [
           {
-            "name": "Bug & PR",
-            "color": "red",
-            "tabs": [
-              0,
-              1,
-              2,
-              5
-            ]
-          },
-          {
-            "name": "JS Docs",
-            "color": "blue",
-            "tabs": [
-              3,
-              4
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "model": "gemini-3.5-flash",
-      "task": "news-shopping-music",
-      "success": true,
-      "validFirstTry": true,
-      "validAfterRetry": true,
-      "attempts": 1,
-      "latencyS": 26.4,
-      "firstTokenS": 25.88,
-      "tokensIn": 378,
-      "tokensOut": 156,
-      "tokensThinking": 0,
-      "cost": 0.001971,
-      "fails": [],
-      "firstErrors": [],
-      "reply": {
-        "session_name": "Cricket, Headphones & Music",
-        "summary": "Browsing live cricket updates, researching wireless noise-canceling headphones, and listening to Spotify playlists.",
-        "groups": [
-          {
-            "name": "Cricket",
-            "color": "blue",
-            "tabs": [
-              0,
-              1
-            ]
-          },
-          {
-            "name": "Headphone Research",
-            "color": "yellow",
-            "tabs": [
-              2,
-              3
-            ]
-          },
-          {
-            "name": "Music & Playlists",
-            "color": "green",
-            "tabs": [
-              4,
-              5
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "model": "gemini-3.5-flash",
-      "task": "research-paper",
-      "success": true,
-      "validFirstTry": true,
-      "validAfterRetry": true,
-      "attempts": 1,
-      "latencyS": 37.09,
-      "firstTokenS": 36.76,
-      "tokensIn": 358,
-      "tokensOut": 75,
-      "tokensThinking": 0,
-      "cost": 0.001212,
-      "fails": [],
-      "firstErrors": [],
-      "reply": {
-        "session_name": "LLM Scaling Laws Research",
-        "summary": "Tabs focused on reading literature, searching papers, and writing a survey draft on LLM scaling laws.",
-        "groups": [
-          {
-            "name": "LLM Scaling Papers",
+            "name": "GitHub & Debugging",
             "color": "blue",
             "tabs": [
               0,
@@ -274,8 +201,102 @@
             ]
           },
           {
-            "name": "Research & Writing",
+            "name": "JavaScript Docs",
             "color": "orange",
+            "tabs": [
+              3,
+              4
+            ]
+          },
+          {
+            "name": "Local Environment",
+            "color": "green",
+            "tabs": [
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "task": "news-shopping-music",
+      "success": true,
+      "apiError": false,
+      "validFirstTry": true,
+      "validAfterRetry": true,
+      "attempts": 1,
+      "latencyS": 28.53,
+      "firstTokenS": 28.25,
+      "tokensIn": 378,
+      "tokensOut": 89,
+      "tokensThinking": 0,
+      "cost": 0.000456,
+      "fails": [],
+      "firstErrors": [],
+      "reply": {
+        "session_name": "Cricket, Headphones & Music",
+        "summary": "This window contains live cricket updates and news, research on noise-canceling headphones, and Spotify playlists for listening.",
+        "groups": [
+          {
+            "name": "Cricket Updates",
+            "color": "blue",
+            "tabs": [
+              0,
+              1
+            ]
+          },
+          {
+            "name": "Headphone Research",
+            "color": "orange",
+            "tabs": [
+              2,
+              3
+            ]
+          },
+          {
+            "name": "Music Playlists",
+            "color": "pink",
+            "tabs": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "task": "research-paper",
+      "success": true,
+      "apiError": false,
+      "validFirstTry": true,
+      "validAfterRetry": true,
+      "attempts": 1,
+      "latencyS": 21.57,
+      "firstTokenS": 21.29,
+      "tokensIn": 358,
+      "tokensOut": 76,
+      "tokensThinking": 0,
+      "cost": 0.000407,
+      "fails": [],
+      "firstErrors": [],
+      "reply": {
+        "session_name": "LLM Scaling Laws Research",
+        "summary": "This window is for researching and drafting a survey paper on large language model scaling laws and compute-optimal training.",
+        "groups": [
+          {
+            "name": "Research Papers",
+            "color": "blue",
+            "tabs": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "Drafting & References",
+            "color": "green",
             "tabs": [
               3,
               4,
@@ -286,23 +307,24 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "wedding-planning",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 34.44,
-      "firstTokenS": 34.07,
+      "latencyS": 2.32,
+      "firstTokenS": 2.22,
       "tokensIn": 354,
-      "tokensOut": 84,
-      "tokensThinking": 0,
-      "cost": 0.001287,
+      "tokensOut": 77,
+      "tokensThinking": 261,
+      "cost": 0.001191,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Wedding Planning & Q1 Work Planning",
-        "summary": "Tabs organized into Indian wedding prep (venues, attire, guests) and Q1 work roadmap planning (Jira, Slides, Confluence).",
+        "session_name": "Wedding Planning and Q1 Work Roadmap",
+        "summary": "This window is used for organizing a wedding in Jaipur and preparing for upcoming Q1 work planning and objectives.",
         "groups": [
           {
             "name": "Wedding Planning",
@@ -314,7 +336,7 @@
             ]
           },
           {
-            "name": "Q1 Work Planning",
+            "name": "Q1 Work Roadmap",
             "color": "blue",
             "tabs": [
               3,
@@ -326,23 +348,24 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "non-english-titles",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 48.96,
-      "firstTokenS": 48.66,
+      "latencyS": 48.9,
+      "firstTokenS": 48.59,
       "tokensIn": 294,
-      "tokensOut": 63,
-      "tokensThinking": 0,
-      "cost": 0.001008,
+      "tokensOut": 71,
+      "tokensThinking": 461,
+      "cost": 0.001743,
       "fails": [],
       "firstErrors": [],
       "reply": {
         "session_name": "Delhi Weather & Paneer Recipes",
-        "summary": "Checking Delhi weather forecasts and finding Paneer Butter Masala recipes.",
+        "summary": "This window is for checking the local weather forecast in Delhi and comparing recipes for Paneer Butter Masala.",
         "groups": [
           {
             "name": "Delhi Weather",
@@ -364,27 +387,28 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "big-window",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 26.96,
-      "firstTokenS": 25.95,
+      "latencyS": 1.82,
+      "firstTokenS": 1.3,
       "tokensIn": 731,
-      "tokensOut": 250,
+      "tokensOut": 151,
       "tokensThinking": 0,
-      "cost": 0.0033465,
+      "cost": 0.0008185,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "AI Course, House Hunting, Investments & Work",
-        "summary": "Managing AI course assignments and Chrome extension dev, searching for rental flats, checking investment portfolios, and handling workplace comms.",
+        "session_name": "Work, AI Learning, Apartment Hunting, and Finance",
+        "summary": "This window contains a mix of daily work communication, AI development studies for an assignment, apartment hunting in Indiranagar, and personal finance management.",
         "groups": [
           {
-            "name": "Work Comms & Schedule",
-            "color": "blue",
+            "name": "Communications",
+            "color": "grey",
             "tabs": [
               0,
               1,
@@ -393,8 +417,8 @@
             ]
           },
           {
-            "name": "AI Course & Ext Dev",
-            "color": "purple",
+            "name": "AI Course & Dev",
+            "color": "blue",
             "tabs": [
               3,
               4,
@@ -407,8 +431,8 @@
             ]
           },
           {
-            "name": "House Relocation",
-            "color": "orange",
+            "name": "Apartment Hunting",
+            "color": "green",
             "tabs": [
               9,
               10,
@@ -418,7 +442,7 @@
           },
           {
             "name": "Finance & Stocks",
-            "color": "green",
+            "color": "orange",
             "tabs": [
               13,
               14,
@@ -430,26 +454,27 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
+      "model": "gemini-3-flash-preview",
       "task": "ambiguous-titles",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 33.06,
-      "firstTokenS": 32.54,
+      "latencyS": 3.26,
+      "firstTokenS": 2.91,
       "tokensIn": 257,
       "tokensOut": 125,
-      "tokensThinking": 0,
-      "cost": 0.0015105,
+      "tokensThinking": 439,
+      "cost": 0.0018205,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Travel Booking & Google Cloud Setup",
-        "summary": "This window is split between searching for Bangalore to Mysore travel options and managing Google Cloud API keys.",
+        "session_name": "Mysore Travel & Google API Management",
+        "summary": "This window contains travel bookings for a trip to Mysore alongside Google Cloud and AI Studio developer configurations.",
         "groups": [
           {
-            "name": "Travel Booking",
+            "name": "Travel Planning",
             "color": "blue",
             "tabs": [
               0,
@@ -458,7 +483,47 @@
             ]
           },
           {
-            "name": "Google Cloud & AI",
+            "name": "Google Developer Tools",
+            "color": "yellow",
+            "tabs": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "model": "gemini-3-flash-preview",
+      "task": "duplicate-tabs",
+      "success": true,
+      "apiError": false,
+      "validFirstTry": true,
+      "validAfterRetry": true,
+      "attempts": 1,
+      "latencyS": 10.69,
+      "firstTokenS": 10.35,
+      "tokensIn": 274,
+      "tokensOut": 74,
+      "tokensThinking": 0,
+      "cost": 0.000359,
+      "fails": [],
+      "firstErrors": [],
+      "reply": {
+        "session_name": "Python AsyncIO Coding and Food Ordering",
+        "summary": "This window contains resources for learning and implementing asynchronous programming in Python alongside food delivery options for a break.",
+        "groups": [
+          {
+            "name": "Python AsyncIO Docs",
+            "color": "blue",
+            "tabs": [
+              0,
+              1,
+              2
+            ]
+          },
+          {
+            "name": "Food Delivery",
             "color": "orange",
             "tabs": [
               3,
@@ -469,45 +534,27 @@
       }
     },
     {
-      "model": "gemini-3.5-flash",
-      "task": "duplicate-tabs",
-      "success": false,
-      "validFirstTry": false,
-      "validAfterRetry": false,
-      "attempts": 0,
-      "latencyS": 306.1,
-      "firstTokenS": null,
-      "tokensIn": 0,
-      "tokensOut": 0,
-      "tokensThinking": 0,
-      "cost": 0,
-      "fails": [
-        "fetch failed"
-      ],
-      "firstErrors": [],
-      "reply": null
-    },
-    {
       "model": "gemini-3.1-flash-lite",
       "task": "course-and-trip",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 2.07,
-      "firstTokenS": 1.62,
+      "latencyS": 1.21,
+      "firstTokenS": 0.94,
       "tokensIn": 374,
-      "tokensOut": 146,
-      "tokensThinking": 105,
-      "cost": 0.00047,
+      "tokensOut": 145,
+      "tokensThinking": 128,
+      "cost": 0.000503,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "AI Course & Goa Vacation",
-        "summary": "This window contains study materials for an AI course on LLM internals alongside travel planning for a trip to Goa.",
+        "session_name": "EAG Course & Goa Trip Planning",
+        "summary": "This window contains learning resources for LLM internals and travel planning for an upcoming trip to Goa.",
         "groups": [
           {
-            "name": "AI Study",
+            "name": "LLM Coursework",
             "color": "blue",
             "tabs": [
               0,
@@ -517,7 +564,7 @@
             ]
           },
           {
-            "name": "Goa Trip Planning",
+            "name": "Goa Trip",
             "color": "green",
             "tabs": [
               4,
@@ -531,29 +578,38 @@
     {
       "model": "gemini-3.1-flash-lite",
       "task": "single-topic",
-      "success": true,
+      "success": false,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.14,
-      "firstTokenS": 0.98,
+      "latencyS": 1.19,
+      "firstTokenS": 0.92,
       "tokensIn": 264,
-      "tokensOut": 62,
-      "tokensThinking": 113,
-      "cost": 0.0003285,
-      "fails": [],
+      "tokensOut": 76,
+      "tokensThinking": 119,
+      "cost": 0.0003585,
+      "fails": [
+        "tabs 0,1,2,3 should share a group"
+      ],
       "firstErrors": [],
       "reply": {
-        "session_name": "React useEffect Learning",
-        "summary": "This window contains documentation and troubleshooting resources for understanding and debugging the React useEffect hook.",
+        "session_name": "React useEffect Research",
+        "summary": "A collection of resources for learning and debugging React's useEffect hook.",
         "groups": [
           {
-            "name": "useEffect Study",
+            "name": "React useEffect Docs",
             "color": "blue",
             "tabs": [
               0,
               1,
-              2,
+              2
+            ]
+          },
+          {
+            "name": "Debugging",
+            "color": "red",
+            "tabs": [
               3
             ]
           }
@@ -564,23 +620,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "same-site-different-tasks",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.41,
-      "firstTokenS": 1.02,
+      "latencyS": 1.26,
+      "firstTokenS": 0.95,
       "tokensIn": 312,
-      "tokensOut": 117,
-      "tokensThinking": 110,
-      "cost": 0.0004185,
+      "tokensOut": 130,
+      "tokensThinking": 120,
+      "cost": 0.000453,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Transformers Learning & Cooking",
-        "summary": "A window combining study materials on transformer architecture and recipes for making butter chicken.",
+        "session_name": "AI Study and Butter Chicken Dinner",
+        "summary": "A collection of research materials on Transformer models combined with recipes for preparing dinner.",
         "groups": [
           {
-            "name": "Transformer Models",
+            "name": "Transformers Research",
             "color": "blue",
             "tabs": [
               0,
@@ -603,23 +660,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "job-hunt",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.84,
-      "firstTokenS": 1.46,
+      "latencyS": 2.48,
+      "firstTokenS": 2.24,
       "tokensIn": 366,
-      "tokensOut": 122,
-      "tokensThinking": 119,
-      "cost": 0.000453,
+      "tokensOut": 128,
+      "tokensThinking": 111,
+      "cost": 0.00045,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Job Hunt and Bill Payments",
-        "summary": "This window contains open job applications and personal finance tasks to be completed.",
+        "session_name": "Job Hunt & Bill Payments",
+        "summary": "This window is used for managing a job search in AI/ML engineering alongside routine utility bill payments.",
         "groups": [
           {
-            "name": "Job Applications",
+            "name": "Job Search",
             "color": "blue",
             "tabs": [
               0,
@@ -629,7 +687,7 @@
             ]
           },
           {
-            "name": "Finance",
+            "name": "Utilities",
             "color": "green",
             "tabs": [
               4,
@@ -644,22 +702,23 @@
       "model": "gemini-3.1-flash-lite",
       "task": "debugging-session",
       "success": false,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.49,
-      "firstTokenS": 1.12,
+      "latencyS": 3.33,
+      "firstTokenS": 3.12,
       "tokensIn": 378,
-      "tokensOut": 150,
-      "tokensThinking": 123,
-      "cost": 0.000504,
+      "tokensOut": 102,
+      "tokensThinking": 111,
+      "cost": 0.000414,
       "fails": [
         "tabs 0,1,2 should share a group"
       ],
       "firstErrors": [],
       "reply": {
-        "session_name": "Acme Web OrderTable Bug Fix",
-        "summary": "Debugging and resolving the map undefined error in the OrderTable component.",
+        "session_name": "Fixing OrderTable Bug",
+        "summary": "Debugging and resolving a 'map' property error in the OrderTable component.",
         "groups": [
           {
             "name": "Issue & PR",
@@ -670,19 +729,19 @@
             ]
           },
           {
-            "name": "Documentation",
+            "name": "CI & Testing",
             "color": "blue",
-            "tabs": [
-              3,
-              4
-            ]
-          },
-          {
-            "name": "Deployment & Dev",
-            "color": "green",
             "tabs": [
               2,
               5
+            ]
+          },
+          {
+            "name": "Documentation",
+            "color": "yellow",
+            "tabs": [
+              3,
+              4
             ]
           }
         ]
@@ -692,23 +751,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "news-shopping-music",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.55,
-      "firstTokenS": 1.19,
+      "latencyS": 2.13,
+      "firstTokenS": 1.62,
       "tokensIn": 378,
-      "tokensOut": 153,
-      "tokensThinking": 143,
-      "cost": 0.0005385,
+      "tokensOut": 166,
+      "tokensThinking": 125,
+      "cost": 0.000531,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Cricket, Audio Tech Research, and Music",
-        "summary": "Browsing cricket scores, researching headphone purchases, and listening to music.",
+        "session_name": "Cricket News and Tech Shopping",
+        "summary": "This window tracks live cricket updates, headphone research, and study music playlists.",
         "groups": [
           {
-            "name": "Cricket Coverage",
+            "name": "Cricket Updates",
             "color": "red",
             "tabs": [
               0,
@@ -724,7 +784,7 @@
             ]
           },
           {
-            "name": "Music Playlists",
+            "name": "Music & Audio",
             "color": "green",
             "tabs": [
               4,
@@ -738,23 +798,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "research-paper",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.38,
-      "firstTokenS": 1.05,
+      "latencyS": 1.32,
+      "firstTokenS": 0.94,
       "tokensIn": 358,
-      "tokensOut": 142,
-      "tokensThinking": 121,
-      "cost": 0.000484,
+      "tokensOut": 121,
+      "tokensThinking": 132,
+      "cost": 0.000469,
       "fails": [],
       "firstErrors": [],
       "reply": {
         "session_name": "LLM Scaling Laws Research",
-        "summary": "This window contains foundational papers, research tools, and a drafting project focused on scaling laws for large language models.",
+        "summary": "Conducting research and drafting a survey paper on LLM scaling laws.",
         "groups": [
           {
-            "name": "Foundational Papers",
+            "name": "Core Literature",
             "color": "blue",
             "tabs": [
               0,
@@ -763,7 +824,7 @@
             ]
           },
           {
-            "name": "Research & Writing",
+            "name": "Research & Drafting",
             "color": "green",
             "tabs": [
               3,
@@ -778,20 +839,21 @@
       "model": "gemini-3.1-flash-lite",
       "task": "wedding-planning",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.08,
-      "firstTokenS": 0.77,
+      "latencyS": 1.8,
+      "firstTokenS": 1.38,
       "tokensIn": 354,
-      "tokensOut": 138,
-      "tokensThinking": 109,
-      "cost": 0.000459,
+      "tokensOut": 120,
+      "tokensThinking": 131,
+      "cost": 0.000465,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Wedding Planning and Q1 Work Projects",
-        "summary": "This window contains tabs related to personal wedding arrangements and professional Q1 project management.",
+        "session_name": "Wedding Planning and Q1 Project Work",
+        "summary": "This window manages personal wedding preparation alongside professional quarterly project planning.",
         "groups": [
           {
             "name": "Wedding Planning",
@@ -803,7 +865,7 @@
             ]
           },
           {
-            "name": "Q1 Project Planning",
+            "name": "Work Planning",
             "color": "blue",
             "tabs": [
               3,
@@ -818,20 +880,21 @@
       "model": "gemini-3.1-flash-lite",
       "task": "non-english-titles",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.59,
-      "firstTokenS": 1.39,
+      "latencyS": 1.52,
+      "firstTokenS": 1.29,
       "tokensIn": 294,
-      "tokensOut": 120,
-      "tokensThinking": 118,
-      "cost": 0.0004305,
+      "tokensOut": 121,
+      "tokensThinking": 113,
+      "cost": 0.0004245,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Delhi weather & cooking research",
-        "summary": "This window contains weather forecasts for Delhi and various recipes for Paneer Butter Masala.",
+        "session_name": "Delhi weather & Recipe research",
+        "summary": "This window contains weather reports for Delhi and two different recipes for Paneer Butter Masala.",
         "groups": [
           {
             "name": "Delhi Weather",
@@ -856,23 +919,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "big-window",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.56,
-      "firstTokenS": 0.88,
+      "latencyS": 1.35,
+      "firstTokenS": 0.79,
       "tokensIn": 731,
-      "tokensOut": 235,
-      "tokensThinking": 116,
-      "cost": 0.00070925,
+      "tokensOut": 203,
+      "tokensThinking": 114,
+      "cost": 0.00065825,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Productivity, Housing & Finance",
-        "summary": "Managing daily communication, a software extension project, apartment hunting in Bangalore, and personal financial tracking.",
+        "session_name": "Dev Work, Relocation & Finance",
+        "summary": "A collection of tabs for development tasks, planning a move to Indiranagar, managing investments, and daily communication/planning.",
         "groups": [
           {
-            "name": "Work & Admin",
+            "name": "Communication & Planning",
             "color": "blue",
             "tabs": [
               0,
@@ -882,10 +946,9 @@
             ]
           },
           {
-            "name": "Extension Project",
-            "color": "yellow",
+            "name": "Extension Development",
+            "color": "red",
             "tabs": [
-              3,
               4,
               5,
               6,
@@ -896,8 +959,15 @@
             ]
           },
           {
-            "name": "Apartment Hunt",
+            "name": "Coursework",
             "color": "green",
+            "tabs": [
+              3
+            ]
+          },
+          {
+            "name": "Relocation - Indiranagar",
+            "color": "orange",
             "tabs": [
               9,
               10,
@@ -906,8 +976,8 @@
             ]
           },
           {
-            "name": "Finance",
-            "color": "red",
+            "name": "Finance & Markets",
+            "color": "purple",
             "tabs": [
               13,
               14,
@@ -922,23 +992,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "ambiguous-titles",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.25,
-      "firstTokenS": 0.94,
+      "latencyS": 1.23,
+      "firstTokenS": 0.88,
       "tokensIn": 257,
-      "tokensOut": 116,
-      "tokensThinking": 136,
-      "cost": 0.00044225,
+      "tokensOut": 134,
+      "tokensThinking": 133,
+      "cost": 0.00046475,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Bangalore to Mysore trip planning",
-        "summary": "Comparing travel options to Mysore and managing Google Cloud API configurations.",
+        "session_name": "Trip planning & Dev work",
+        "summary": "This window contains travel planning for a trip to Mysore and Google Cloud API management tasks.",
         "groups": [
           {
-            "name": "Trip Planning",
+            "name": "Trip to Mysore",
             "color": "blue",
             "tabs": [
               0,
@@ -947,7 +1018,7 @@
             ]
           },
           {
-            "name": "Cloud Development",
+            "name": "API & Cloud Dev",
             "color": "purple",
             "tabs": [
               3,
@@ -961,23 +1032,24 @@
       "model": "gemini-3.1-flash-lite",
       "task": "duplicate-tabs",
       "success": true,
+      "apiError": false,
       "validFirstTry": true,
       "validAfterRetry": true,
       "attempts": 1,
-      "latencyS": 1.25,
-      "firstTokenS": 0.82,
+      "latencyS": 3.69,
+      "firstTokenS": 3.52,
       "tokensIn": 274,
-      "tokensOut": 131,
-      "tokensThinking": 128,
-      "cost": 0.000457,
+      "tokensOut": 85,
+      "tokensThinking": 120,
+      "cost": 0.000376,
       "fails": [],
       "firstErrors": [],
       "reply": {
-        "session_name": "Python Async IO & Food Ordering",
-        "summary": "This window contains learning resources for Python asynchronous programming and tabs for ordering food.",
+        "session_name": "Python AsyncIO and Lunch Planning",
+        "summary": "A window combining technical research on Python's asyncio module with food delivery browsing.",
         "groups": [
           {
-            "name": "Python Async IO",
+            "name": "AsyncIO Research",
             "color": "blue",
             "tabs": [
               0,
@@ -999,32 +1071,34 @@
   ],
   "summary": [
     {
-      "model": "gemini-3.5-flash",
-      "tasks": 12,
-      "success": 11,
-      "validFirstTry": 11,
-      "validAfterRetry": 11,
-      "retries": 0,
-      "medianLatencyS": 34.44,
-      "p95LatencyS": 100.85,
-      "medianFirstTokenS": 34.07,
-      "tokensIn": 4066,
-      "tokensOut": 1090,
-      "totalCost": 0.015909
-    },
-    {
-      "model": "gemini-3.1-flash-lite",
+      "model": "gemini-3-flash-preview",
       "tasks": 12,
       "success": 11,
       "validFirstTry": 12,
       "validAfterRetry": 12,
       "retries": 0,
-      "medianLatencyS": 1.45,
-      "p95LatencyS": 2.07,
-      "medianFirstTokenS": 1.0350000000000001,
+      "apiErrors": 0,
+      "medianLatencyS": 4.13,
+      "p95LatencyS": 48.9,
+      "medianFirstTokenS": 3.87,
       "tokensIn": 4340,
-      "tokensOut": 3073,
-      "totalCost": 0.0056945
+      "tokensOut": 3092,
+      "totalCost": 0.011446
+    },
+    {
+      "model": "gemini-3.1-flash-lite",
+      "tasks": 12,
+      "success": 10,
+      "validFirstTry": 12,
+      "validAfterRetry": 12,
+      "retries": 0,
+      "apiErrors": 0,
+      "medianLatencyS": 1.435,
+      "p95LatencyS": 3.69,
+      "medianFirstTokenS": 1.12,
+      "tokensIn": 4340,
+      "tokensOut": 2988,
+      "totalCost": 0.005567
     }
   ]
 }

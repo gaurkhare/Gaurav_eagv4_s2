@@ -21,6 +21,7 @@ export async function runBaseline({ apiKey, models, tasks = TASKS, onProgress = 
       const row = {
         model, task: task.id,
         success: r.ok && fails.length === 0,
+        apiError: !r.ok && !!r.error,
         validFirstTry: r.firstTryValid,
         validAfterRetry: r.ok,
         attempts: r.attempts.length,
@@ -56,6 +57,7 @@ export function summarize(rows, models) {
       validFirstTry: rs.filter(r => r.validFirstTry).length,
       validAfterRetry: rs.filter(r => r.validAfterRetry).length,
       retries: rs.filter(r => r.attempts > 1).length,
+      apiErrors: rs.filter(r => r.apiError).length,
       medianLatencyS: median(lat),
       p95LatencyS: p95(lat),
       medianFirstTokenS: median(ttft),
@@ -70,9 +72,9 @@ const pct = (a, b) => `${a}/${b} (${Math.round((100 * a) / b)}%)`;
 const sec = x => (x == null ? "n/a" : `${x.toFixed(2)} s`);
 
 export function markdownTable(result) {
-  const head = "| Model | Success | Valid JSON, 1st try | Valid after 1 retry | Median latency | p95 latency | Median first token | Tokens in / out | Cost (12 tasks) | Cost per task |\n|---|---|---|---|---|---|---|---|---|---|";
+  const head = "| Model | Success | Valid JSON, 1st try | Valid after 1 retry | Median latency | p95 latency | Median first token | Tokens in / out | Cost (12 tasks) | Cost per task | API errors |\n|---|---|---|---|---|---|---|---|---|---|---|";
   const lines = result.summary.map(s =>
-    `| \`${s.model}\` | ${pct(s.success, s.tasks)} | ${pct(s.validFirstTry, s.tasks)} | ${pct(s.validAfterRetry, s.tasks)} | ${sec(s.medianLatencyS)} | ${sec(s.p95LatencyS)} | ${sec(s.medianFirstTokenS)} | ${s.tokensIn.toLocaleString("en-US")} / ${s.tokensOut.toLocaleString("en-US")} | ${fmtUsd(s.totalCost)} | ${fmtUsd(s.totalCost == null ? null : s.totalCost / s.tasks)} |`);
+    `| \`${s.model}\` | ${pct(s.success, s.tasks)} | ${pct(s.validFirstTry, s.tasks)} | ${pct(s.validAfterRetry, s.tasks)} | ${sec(s.medianLatencyS)} | ${sec(s.p95LatencyS)} | ${sec(s.medianFirstTokenS)} | ${s.tokensIn.toLocaleString("en-US")} / ${s.tokensOut.toLocaleString("en-US")} | ${fmtUsd(s.totalCost)} | ${fmtUsd(s.totalCost == null ? null : s.totalCost / s.tasks)} | ${s.apiErrors} |`);
   return [head, ...lines].join("\n").replace("(12 tasks)", `(${result.taskCount} tasks)`);
 }
 
