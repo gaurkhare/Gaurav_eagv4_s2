@@ -1,0 +1,16 @@
+<!DOCTYPE html><meta charset="utf-8"><title>Live view of Chrome windows</title>
+<style>
+body{margin:0;font:15px/1.35 system-ui,-apple-system,"Segoe UI",sans-serif;background:#202124;color:#e8eaed;padding:18px 22px}
+h1{font-size:18px;margin:0 0 4px;color:#fff} .sub{color:#9aa0a6;font-size:13px;margin-bottom:12px}
+.win{background:#2d2e31;border-radius:10px;padding:10px 12px;margin-bottom:12px;border:2px solid transparent;transition:border-color .4s}
+.win.new{border-color:#8ab4f8}
+.wh{display:flex;justify-content:space-between;color:#bdc1c6;font-size:13px;margin-bottom:6px}
+.strip{display:flex;flex-wrap:wrap;gap:4px}
+.tab{background:#3c4043;border-radius:6px;padding:3px 8px;font-size:12.5px;max-width:190px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-bottom:3px solid transparent}
+.pin{background:#5f6368}.pin::before{content:"📌 "}
+.glabel{border-radius:6px;padding:3px 8px;font-size:12.5px;font-weight:700;color:#202124}
+.empty{color:#9aa0a6;font-style:italic}
+</style>
+<h1>Live view of Chrome's windows</h1><div class="sub">Read from chrome.tabs and chrome.tabGroups every 300 ms · the tab strip as Chrome sees it</div>
+<div id="out"></div>
+<script src="view.js"></script>

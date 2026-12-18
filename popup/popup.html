@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Session Saver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>Tab Sessions</h1>
+    <span id="windowInfo" class="muted"></span>
+  </header>
+
+  <section class="save">
+    <input id="name" type="text" placeholder="Name this session (optional)" maxlength="120">
+    <div class="row">
+      <button id="save" class="primary">Save window</button>
+      <button id="saveClose" title="Save, then close this window">Save &amp; close</button>
+    </div>
+    <button id="aiOrganize" class="ai-btn" title="Ask Gemini to name this window and sort its tabs into groups">✨ Organize with AI</button>
+  </section>
+
+  <section id="ai" class="ai" hidden>
+    <div class="ai-head">
+      <b>AI organizer</b>
+      <span id="aiModel" class="muted"></span>
+      <span class="spacer"></span>
+      <button id="aiClose" class="icon" title="Close">✕</button>
+    </div>
+    <div id="aiStatus" class="ai-status"></div>
+    <pre id="aiStream" class="ai-stream" aria-live="polite"></pre>
+    <div id="aiResult" hidden>
+      <div class="ai-name" id="aiName"></div>
+      <div class="muted" id="aiSummary"></div>
+      <div id="aiGroups" class="ai-groups"></div>
+      <div class="row">
+        <button id="aiApply" class="primary" title="Put this window's tabs into these tab groups">Group tabs</button>
+        <button id="aiSave" class="primary-outline" title="Save this window as a session with these groups">Save as session</button>
+      </div>
+    </div>
+    <div id="aiStats" class="ai-stats muted"></div>
+  </section>
+
+  <section class="tools">
+    <input id="search" type="search" placeholder="Search sessions, tab titles or URLs">
+  </section>
+
+  <section id="list" aria-live="polite"></section>
+  <p id="empty" class="empty" hidden>No saved sessions yet. Click <b>Save window</b> to keep this window's tabs for later.</p>
+
+  <div id="toast" class="toast" hidden><span id="toastMsg"></span><button id="toastAction" class="link"></button></div>
+
+  <footer>
+    <label class="toggle" title="When you close a window with 2+ tabs, keep it as a session (last 5 kept)">
+      <input id="autosave" type="checkbox"> Autosave closed windows
+    </label>
+    <span class="spacer"></span>
+    <button id="aiSettings" class="link" title="Gemini API key, model and benchmark">AI ⚙</button>
+    <button id="export" class="link">Export</button>
+    <button id="import" class="link">Import</button>
+    <input id="importFile" type="file" accept="application/json,.json" hidden>
+  </footer>
+
+
+  <template id="card">
+    <article class="card">
+      <div class="head">
+        <span class="badge" hidden>Autosaved</span>
+        <h2 class="title" title="Double-click to rename"></h2>
+        <button class="icon rename" title="Rename">✎</button>
+        <button class="icon del" title="Delete">🗑</button>
+      </div>
+      <div class="meta"></div>
+      <div class="chips"></div>
+      <div class="icons"></div>
+      <div class="row">
+        <button class="open primary-outline" title="Open these tabs in a new window">Open window</button>
+        <button class="here" title="Add these tabs to the current window">Add here</button>
+        <button class="more" aria-expanded="false">Tabs ▾</button>
+      </div>
+      <ol class="tabs" hidden></ol>
+    </article>
+  </template>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

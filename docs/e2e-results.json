@@ -1,0 +1,86 @@
+{
+  "date": "2026-12-10T16:41:00.725Z",
+  "checks": [
+    {
+      "name": "Save window creates a session card",
+      "ok": true,
+      "detail": " Autosaved EAG week 1 ✎ 🗑 24 tabs · 3 groups · 2 pinned · just now EAG coursePapersGoa tr"
+    },
+    {
+      "name": "Own popup page is not saved",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Restore reopens every tab in order with pins and groups",
+      "ok": true,
+      "detail": "24/24 tabs identical"
+    },
+    {
+      "name": "Closing a window autosaves it",
+      "ok": true,
+      "detail": "Closed window · Thu 10 Dec, 16:41 · 127.0.0.1 | EAG week 1"
+    },
+    {
+      "name": "Rename persists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Search filters by tab URL",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Search shows no-match message",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Delete then Undo",
+      "ok": true,
+      "detail": "2 → 1 → 2"
+    },
+    {
+      "name": "Export then Import doubles the list",
+      "ok": true,
+      "detail": "2 → 4"
+    },
+    {
+      "name": "Large sessions restore completely",
+      "ok": true,
+      "detail": "10/10, 50/50, 100/100"
+    }
+  ],
+  "storageBytesFor24Tabs": 2170,
+  "restore24": {
+    "at": 1796920863246,
+    "groups": 3,
+    "ms": 569,
+    "tabs": 24
+  },
+  "scaling": [
+    {
+      "tabs": 10,
+      "saveMs": 4,
+      "restoreMs": 278,
+      "bytes": 983,
+      "restoredTabs": 10
+    },
+    {
+      "tabs": 50,
+      "saveMs": 4,
+      "restoreMs": 1213,
+      "bytes": 4389,
+      "restoredTabs": 50
+    },
+    {
+      "tabs": 100,
+      "saveMs": 14,
+      "restoreMs": 2486,
+      "bytes": 8833,
+      "restoredTabs": 100
+    }
+  ],
+  "saveClickMs": 79
+}

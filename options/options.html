@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Tab Session Saver · AI settings &amp; benchmark</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <main>
+    <h1>✨ AI settings &amp; benchmark</h1>
+    <p class="muted">"Organize with AI" sends this window's tab <b>titles and URLs</b> (nothing else) to the Gemini API, using your own key. The key is kept in this browser's local storage and is never synced.</p>
+
+    <section class="card">
+      <h2>Gemini</h2>
+      <label>API key <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">get a free key ↗</a>
+        <input id="apiKey" type="password" autocomplete="off" spellcheck="false" placeholder="Paste your Gemini API key">
+      </label>
+      <label>Model used by the popup
+        <input id="model" list="models" spellcheck="false">
+      </label>
+      <datalist id="models"></datalist>
+      <div class="row">
+        <button id="saveSettings" class="primary">Save</button>
+        <button id="testKey">Test key</button>
+        <span id="settingsMsg" class="muted"></span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Baseline benchmark</h2>
+      <p class="muted">Runs the same <b id="taskCount"></b> baseline windows on two models. Each reply is streamed, parsed, validated against the schema and retried once with the error. A task <b>succeeds</b> when the final JSON is valid and the grouping passes that task's checks (for example, "the Goa trip tabs share a group").</p>
+      <div class="row">
+        <label class="inline">Model A <input id="modelA" list="models" spellcheck="false"></label>
+        <label class="inline">Model B <input id="modelB" list="models" spellcheck="false"></label>
+        <button id="run" class="primary">Run benchmark</button>
+        <button id="stop" hidden>Stop</button>
+      </div>
+      <div id="progress" class="progress" hidden><div id="bar"></div></div>
+      <div id="now" class="muted"></div>
+      <pre id="stream" class="stream"></pre>
+
+      <div id="results" hidden>
+        <h3>Results</h3>
+        <div id="summaryTable"></div>
+        <details open><summary>Per task</summary><div id="taskTable"></div></details>
+        <div class="row">
+          <button id="copyMd">Copy table as Markdown</button>
+          <button id="downloadJson">Download results.json</button>
+          <span id="copyMsg" class="muted"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>
